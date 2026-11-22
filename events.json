@@ -16587,7 +16587,7 @@
       {
         "name": "Static 2026 Racing Schedules",
         "adapter": "sources/racing-2026.mjs",
-        "eventCount": 5
+        "eventCount": 4
       },
       {
         "name": "TheSportsDB Logo Registry",
